@@ -1,0 +1,13 @@
+streamlit
+pymupdf
+python-docx
+chromadb
+sentence-transformers
+scikit-learn
+numpy
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+python-dotenv
+google-generativeai

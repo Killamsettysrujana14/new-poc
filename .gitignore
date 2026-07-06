@@ -1,0 +1,11 @@
+# Ignore the virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore local vector store artifacts
+data/vector_store/
+
+# Ignore environment/secret files
+.env

@@ -1,0 +1,70 @@
+====================================================
+RESUME WRITING BEST PRACTICES
+====================================================
+
+A resume should begin with a clear professional summary that highlights the candidate's experience, skills, and career objective.
+
+Use strong action verbs to start every experience bullet point.
+
+Examples of action verbs:
+Developed
+Designed
+Built
+Implemented
+Optimized
+Automated
+Improved
+Created
+Integrated
+Led
+Reduced
+Increased
+Delivered
+Managed
+
+Avoid weak phrases such as:
+Responsible for
+Worked on
+Helped with
+Participated in
+Involved in
+
+Focus on achievements instead of responsibilities.
+
+Poor Example:
+Responsible for developing REST APIs.
+
+Good Example:
+Developed REST APIs that improved application response time by 35%.
+
+Every experience bullet should answer:
+
+• What did you do?
+• Which technology was used?
+• What business value was achieved?
+
+Projects should clearly mention:
+
+Problem Statement
+Solution
+Technology Stack
+Outcome
+
+Maintain consistent formatting.
+
+Use clear section headings:
+
+Professional Summary
+Skills
+Experience
+Projects
+Education
+Certifications
+
+Keep resume concise and easy to read.
+
+Use bullet points instead of large paragraphs.
+
+Check grammar and spelling before submission.
+
+Tailor every resume according to the target job description.

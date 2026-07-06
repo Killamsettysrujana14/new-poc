@@ -1,0 +1,82 @@
+
+*****ATS OPTIMIZATION GUIDELINES*****
+
+
+Applicant Tracking Systems (ATS) scan resumes for important keywords.
+
+Use keywords naturally from the Job Description.
+
+Important ATS sections include:
+
+Skills
+Experience
+Projects
+Education
+
+Use standard headings.
+
+Avoid graphics.
+
+Avoid images.
+
+Avoid tables.
+
+Avoid text boxes.
+
+Avoid excessive icons.
+
+Use standard fonts.
+
+Use simple formatting.
+
+Use bullet points.
+
+Mention technical skills naturally.
+
+Avoid keyword stuffing.
+
+Include abbreviations and expanded names.
+
+Examples:
+
+Machine Learning (ML)
+
+Artificial Intelligence (AI)
+
+Retrieval Augmented Generation (RAG)
+
+Representational State Transfer (REST)
+
+Use both framework names and programming languages.
+
+Examples:
+
+Python
+
+Java
+
+Spring Boot
+
+FastAPI
+
+LangChain
+
+LlamaIndex
+
+Docker
+
+Kubernetes
+
+AWS
+
+Azure
+
+Git
+
+SQL
+
+PostgreSQL
+
+MongoDB
+
+ATS systems generally rank resumes higher when important keywords appear naturally throughout the resume.

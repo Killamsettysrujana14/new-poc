@@ -1,0 +1,122 @@
+
+***INDUSTRY HIRING EXPECTATIONS***
+
+Software Engineer Roles
+
+Hiring managers expect candidates to demonstrate:
+
+Programming Languages
+
+Java
+Python
+JavaScript
+
+Frameworks
+
+Spring Boot
+FastAPI
+Django
+React
+
+Database Knowledge
+
+SQL
+PostgreSQL
+MySQL
+MongoDB
+
+Cloud Technologies
+
+AWS
+Azure
+Google Cloud Platform
+
+DevOps
+
+Docker
+Kubernetes
+Git
+CI/CD
+
+API Development
+
+REST APIs
+Microservices
+
+----------------------------------------------------
+
+AI Engineer Roles
+
+Hiring managers expect:
+
+Machine Learning
+
+Deep Learning
+
+Neural Networks
+
+Large Language Models (LLMs)
+
+Prompt Engineering
+
+Retrieval Augmented Generation (RAG)
+
+Vector Databases
+
+ChromaDB
+
+FAISS
+
+LangChain
+
+LlamaIndex
+
+OpenAI API
+
+Gemini API
+
+Model Evaluation
+
+AI Deployment
+
+----------------------------------------------------
+
+Data Engineer Roles
+
+Hiring managers expect:
+
+ETL Pipelines
+
+Apache Spark
+
+Hadoop
+
+Data Warehousing
+
+SQL Optimization
+
+Airflow
+
+Data Pipelines
+
+----------------------------------------------------
+
+Business Impact
+
+Recruiters strongly prefer resumes that include measurable achievements.
+
+Examples:
+
+Reduced API response time by 35%.
+
+Improved machine learning accuracy by 18%.
+
+Reduced infrastructure cost by 22%.
+
+Optimized SQL queries reducing execution time by 40%.
+
+Automated deployment process saving 8 hours every week.
+
+Improved customer satisfaction by 15%.
+
+Hiring managers value candidates who explain both technical implementation and business outcome.
